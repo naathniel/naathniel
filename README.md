@@ -7,7 +7,7 @@ FiveM resources, Discord bots, and Windows desktop apps that look as good as the
 
 <br>
 
-<a href="[YOUR DISCORD INVITE]"><img src="https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+<a href="https://discord.gg/nthn"><img src="https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 <a href="https://github.com/naathniel/stackd"><img src="https://img.shields.io/badge/Stackd-Download-0068E8?style=for-the-badge&logo=windows11&logoColor=white" alt="Stackd"></a>
 
 </div>
